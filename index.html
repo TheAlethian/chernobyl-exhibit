@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chernobyl: Survival & Legacy — A Museum Exhibit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">☢ CHERNOBYL EXHIBIT</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#short-term">Short-Term</a></li>
+        <li><a href="#survivors">Voices</a></li>
+        <li><a href="#long-term">Long-Term</a></li>
+        <li><a href="#ecology">Ecology</a></li>
+        <li><a href="#objects">Artifacts</a></li>
+        <li><a href="#legacy">Legacy</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Museum Exhibit</p>
+      <h1 class="hero-title">CHERNOBYL</h1>
+      <h2 class="hero-subtitle">Survival &amp; Legacy</h2>
+      <p class="hero-desc">April 26, 1986 — The world's worst nuclear disaster. Explore the science of survival, the human cost, and the remarkable story of life returning to the exclusion zone.</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-num">31</span>
+          <span class="stat-label">Immediate Deaths</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-num">600K+</span>
+          <span class="stat-label">Liquidators Deployed</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-num">350K+</span>
+          <span class="stat-label">People Evacuated</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-num">2,600 km²</span>
+          <span class="stat-label">Exclusion Zone</span>
+        </div>
+      </div>
+      <a href="#timeline" class="hero-cta">Begin the Exhibit ↓</a>
+    </div>
+  </section>
+
+  <!-- ===== TIMELINE ===== -->
+  <section id="timeline" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gallery I</span>
+        <h2 class="section-title">The Night of April 26, 1986</h2>
+        <p class="section-desc">A sequence of critical failures, human decisions, and catastrophic consequences unfolded in the early hours of a spring morning.</p>
+      </div>
+      <div class="timeline-grid">
+        <div class="timeline-item" data-time="01:00">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tl-time">01:00 AM</span>
+            <h3>Night Shift Begins</h3>
+            <p>The night shift takes over Reactor No. 4 under Shift Supervisor Aleksandr Akimov. The safety test — delayed 9 hours — is finally authorized to proceed.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-time="01:23">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tl-time">01:23:04 AM</span>
+            <h3>Test Begins</h3>
+            <p>Steam supply to the turbine is shut off. The reactor's power is at a dangerously unstable low level of ~200 MW, far below the planned 700–1,000 MW.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-time="01:23:40">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tl-time">01:23:40 AM</span>
+            <h3>Emergency Shutdown Ordered</h3>
+            <p>Senior Engineer Leonid Toptunov initiates an emergency shutdown (AZ-5 button). Due to a fatal design flaw, inserting the control rods causes a massive power surge instead of stopping the reaction.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-time="01:23:47">
+          <div class="timeline-dot timeline-dot-red"></div>
+          <div class="timeline-card timeline-card-critical">
+            <span class="tl-time">01:23:47 AM — CRITICAL</span>
+            <h3>Explosion</h3>
+            <p>Reactor power surges to an estimated 30,000 MW — 10× its design limit. Two massive steam explosions blow the 1,000-tonne reactor lid off the building. The reactor core is exposed to open air.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-time="01:30">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tl-time">01:30 AM</span>
+            <h3>First Responders Arrive</h3>
+            <p>Firefighters from Pripyat and Chernobyl arrive, unaware of the true radiation levels. Many receive lethal doses within minutes while fighting what they believe to be a conventional fire.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-time="36h">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tl-time">36 Hours Later</span>
+            <h3>Evacuation of Pripyat</h3>
+            <p>49,614 residents of Pripyat are evacuated by bus convoy. Told to bring only essentials for "three days," most would never return. The 10 km exclusion zone is established.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-time="May">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tl-time">May–November 1986</span>
+            <h3>The Sarcophagus</h3>
+            <p>Over 600,000 "liquidators" — soldiers, miners, engineers — work to contain the disaster. A concrete sarcophagus is built in just 206 days to entomb the reactor.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-time="2016">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tl-time">2016</span>
+            <h3>New Safe Confinement</h3>
+            <p>A €1.5 billion steel arch — the largest movable structure ever built at 108 m tall and 257 m wide — is slid over the original sarcophagus to contain radiation for 100 years.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SHORT-TERM SURVIVAL ===== -->
+  <section id="short-term" class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gallery II</span>
+        <h2 class="section-title">Short-Term Survival</h2>
+        <p class="section-desc">The immediate aftermath: acute radiation syndrome, the race to contain the disaster, and the human cost of the first weeks and months.</p>
+      </div>
+
+      <div class="exhibit-grid">
+        <div class="exhibit-card">
+          <div class="exhibit-img-wrap">
+            <img src="images/reactor_damage.jpg" alt="Reactor 4 damage" loading="lazy" />
+            <div class="exhibit-img-caption">
+              <em>Aerial View of the Destroyed Reactor No. 4</em>. 1986. <em>The Atlantic</em>, www.theatlantic.com/photo/2011/03/the-chernobyl-disaster-25-years-later/100033/.
+            </div>
+          </div>
+          <div class="exhibit-text">
+            <h3>The Explosion and Immediate Casualties</h3>
+            <p>The initial explosions killed two engineers instantly — Valery Khodemchuk (whose body was never recovered) and Vladimir Shashenok. Within hours, 134 workers were hospitalized with <strong>Acute Radiation Syndrome (ARS)</strong>, having received doses between 1 and 16 Gray (Gy) — doses that cause severe damage to bone marrow, the gastrointestinal tract, and the cardiovascular system (UNSCEAR 2008).</p>
+            <p>Of the 134 ARS patients, <strong>28 died within three months</strong>. Those who received doses above 6.5 Gy had a 95% fatality rate. The survivors required bone marrow transplants and years of intensive medical care. Cataracts, skin damage, and immune system compromise persisted for decades.</p>
+            <div class="fact-box">
+              <span class="fact-icon">⚡</span>
+              <p>The reactor power surged to an estimated <strong>30,000 MW</strong> — ten times its design limit — in the seconds before the explosion.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="exhibit-card exhibit-card-reverse">
+          <div class="exhibit-img-wrap">
+            <img src="images/liquidators_cleanup.jpg" alt="Liquidators at work" loading="lazy" />
+            <div class="exhibit-img-caption">
+              <em>Liquidators Clearing Radioactive Debris from the Reactor Roof</em>. 1986. <em>The Atlantic</em>, www.theatlantic.com/photo/2011/03/the-chernobyl-disaster-25-years-later/100033/.
+            </div>
+          </div>
+          <div class="exhibit-text">
+            <h3>The Liquidators: Heroes of Containment</h3>
+            <p>Between 1986 and 1990, an estimated <strong>600,000 people</strong> were officially granted "liquidator" status — firefighters, military personnel, engineers, miners, and civilian workers who participated in the cleanup. Some estimates suggest the true number may have been as high as 830,000.</p>
+            <p>Roof workers — called "bio-robots" because actual robots failed in the extreme radiation — could spend only <strong>40–90 seconds</strong> on the rooftop before reaching their maximum permitted radiation dose. Each man shovelled graphite and fuel fragments, then was replaced by the next in line.</p>
+            <div class="fact-box">
+              <span class="fact-icon">⚠️</span>
+              <p>By 2012, the death rate among Ukrainian liquidators had risen from <strong>3.5 to 17.5 per 1,000 people</strong>. In 1988, 68% were considered healthy; by 2014, only <strong>5.5%</strong> remained healthy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ARS Chart -->
+      <div class="chart-section">
+        <h3 class="chart-title">Acute Radiation Syndrome: Dose vs. Outcomes</h3>
+        <p class="chart-desc">Of the 237 workers initially hospitalized, 134 were diagnosed with ARS. The severity of outcomes was directly correlated with radiation dose received (UNSCEAR 2008).</p>
+        <div class="chart-wrap">
+          <canvas id="arsChart"></canvas>
+        </div>
+      </div>
+
+      <!-- Evacuation Stats -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">🏙️</div>
+          <div class="stat-value">49,614</div>
+          <div class="stat-label">Pripyat residents evacuated within 36 hours</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🚌</div>
+          <div class="stat-value">115,000</div>
+          <div class="stat-label">People evacuated from the 30 km zone in 1986</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🏘️</div>
+          <div class="stat-value">350,000+</div>
+          <div class="stat-label">Total people eventually relocated</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🏥</div>
+          <div class="stat-value">134</div>
+          <div class="stat-label">Workers diagnosed with Acute Radiation Syndrome</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">💀</div>
+          <div class="stat-value">31</div>
+          <div class="stat-label">Confirmed deaths within 3 months of the disaster</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">☢️</div>
+          <div class="stat-value">400×</div>
+          <div class="stat-label">More radiation released than the Hiroshima bomb</div>
+        </div>
+      </div>
+
+      <!-- Radiation Spread -->
+      <div class="exhibit-card" style="margin-top: 3rem;">
+        <div class="exhibit-img-wrap">
+          <img src="images/radiation_map_europe.png" alt="Radiation fallout map of Europe" loading="lazy" />
+          <div class="exhibit-img-caption">
+            <em>Caesium-137 Contamination across Europe</em>. 1996. <em>IAEA</em>, www.iaea.org/resources/brochure/chernobyl-looking-back-to-go-forward.
+          </div>
+        </div>
+        <div class="exhibit-text">
+          <h3>The Invisible Cloud: Radiation Across Europe</h3>
+          <p>The reactor fire burned for 10 days, releasing radioactive material across the Soviet Union and Europe. The plume was first detected outside the USSR when alarms triggered at a Swedish nuclear plant on April 28 — two days after the explosion — when workers arrived for their shift carrying radioactive contamination on their clothing.</p>
+          <p>Radioactive fallout was detected across <strong>40% of Europe</strong>. The contamination was highly irregular, depending on wind patterns and rainfall. The most affected areas were Belarus (receiving ~60% of the Soviet Union's contamination), northern Ukraine, and western Russia. Contaminated rainfall also fell on parts of Scandinavia, the UK, and the Alps.</p>
+          <div class="fact-box">
+            <span class="fact-icon">🌍</span>
+            <p>An estimated <strong>5,200 PBq of xenon-133</strong> and <strong>1,760 PBq of iodine-131</strong> were released into the atmosphere — among the largest radioactive releases in history.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VOICES OF SURVIVAL ===== -->
+  <section id="survivors" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gallery III</span>
+        <h2 class="section-title">Voices of Survival</h2>
+        <p class="section-desc">Firsthand accounts from those who lived through the disaster, as recorded by Svetlana Alexievich in <em>Voices from Chernobyl</em>.</p>
+      </div>
+
+      <div class="voices-grid">
+        <div class="voice-card">
+          <div class="voice-quote">
+            <blockquote>
+              "He started to change; every day I met a brand-new person. The burns started to come to the surface. In his mouth, on his tongue, his cheeks - at first there were little lesions, and then they grew. It came off in layers - as white film ... the colour of his face ... his body ... blue, red, grey-brown. And it's all so very mine!"
+            </blockquote>
+          </div>
+          <div class="voice-info">
+            <h4>Lyudmilla Ignatenko</h4>
+            <p>Wife of fireman Vasily Ignatenko, who died 14 days after the disaster from Acute Radiation Syndrome.</p>
+          </div>
+        </div>
+
+        <div class="voice-card">
+          <div class="voice-quote">
+            <blockquote>
+              "We're all Chernobylites. We're not afraid of one another, and if someone gives you an apple or a cucumber from their garden, you take it and eat it. We're not afraid of the radiation. We're afraid of the people who aren't from here."
+            </blockquote>
+          </div>
+          <div class="voice-info">
+            <h4>Sergei Vasilyevich Sobolev</h4>
+            <p>Member of the Executive Committee of the Shield of Chernobyl Association, reflecting on the shared identity of survivors.</p>
+          </div>
+        </div>
+
+        <div class="voice-card">
+          <div class="voice-quote">
+            <blockquote>
+              "I want to bear witness: my daughter died from Chernobyl. And they want us to forget about it."
+            </blockquote>
+          </div>
+          <div class="voice-info">
+            <h4>Nikolai Fomich Kalugin</h4>
+            <p>A father speaking on the personal grief and the struggle against the official narrative of silence.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LONG-TERM HEALTH ===== -->
+  <section id="long-term" class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gallery IV</span>
+        <h2 class="section-title">Long-Term Health Effects</h2>
+        <p class="section-desc">Decades of medical research have revealed the lasting impact of Chernobyl on human health — from thyroid cancer in children to the contested death toll.</p>
+      </div>
+
+      <!-- Thyroid Cancer Chart -->
+      <div class="chart-section">
+        <h3 class="chart-title">Thyroid Cancer Cases in Children: Belarus, Ukraine &amp; Russia</h3>
+        <p class="chart-desc">Iodine-131 released by the disaster concentrated in the thyroid glands of children who consumed contaminated milk and food. The resulting surge in thyroid cancer became the most documented health consequence of Chernobyl (WHO 2006).</p>
+        <div class="chart-wrap">
+          <canvas id="thyroidChart"></canvas>
+        </div>
+        <p class="chart-source">Source: WHO, IAEA Chernobyl Forum 2005; CNSC 2025. As of 2015, nearly 20,000 cases of thyroid cancer in children and adolescents had been reported.</p>
+      </div>
+
+      <!-- Death toll comparison -->
+      <div class="chart-section">
+        <h3 class="chart-title">Estimated Death Toll: A Range of Projections</h3>
+        <p class="chart-desc">The true death toll from Chernobyl remains one of the most contested questions in nuclear history. Different organizations using different methodologies have arrived at vastly different estimates.</p>
+        <div class="chart-wrap chart-wrap-horizontal">
+          <canvas id="deathTollChart"></canvas>
+        </div>
+        <p class="chart-source">Note: Estimates vary widely due to differing methodologies, the Linear No-Threshold (LNT) model assumptions, and political factors. The WHO/IAEA figure covers only Ukraine, Belarus, and Russia; others are global estimates.</p>
+      </div>
+
+      <!-- Health effects cards -->
+      <div class="health-grid">
+        <div class="health-card">
+          <div class="health-icon">🦋</div>
+          <h4>Thyroid Cancer</h4>
+          <p>Nearly <strong>20,000 cases</strong> of thyroid cancer in children and adolescents exposed at the time of the accident were reported as of 2015. The survival rate is high (~98%) when treated, but required lifelong monitoring and medication (WHO 2006).</p>
+        </div>
+        <div class="health-card">
+          <div class="health-icon">🩸</div>
+          <h4>Leukaemia</h4>
+          <p>Studies of liquidators have shown a <strong>small but statistically significant</strong> increase in leukaemia risk. The risk is highest among those who worked in the most contaminated areas in 1986–1987 (UNSCEAR 2008).</p>
+        </div>
+        <div class="health-card">
+          <div class="health-icon">👁️</div>
+          <h4>Cataracts</h4>
+          <p>Cataracts are among the most documented non-cancer effects. Liquidators and residents of heavily contaminated areas show elevated rates of lens opacities, consistent with radiation exposure.</p>
+        </div>
+        <div class="health-card">
+          <div class="health-icon">🧠</div>
+          <h4>Mental Health</h4>
+          <p>The psychological impact has been profound. Studies consistently show higher rates of <strong>anxiety, depression, PTSD</strong>, and alcohol dependency among evacuees and liquidators — often exceeding the physical health burden.</p>
+        </div>
+        <div class="health-card">
+          <div class="health-icon">❤️</div>
+          <h4>Cardiovascular Disease</h4>
+          <p>By 2014, <strong>63% of Ukrainian liquidators</strong> were suffering from cardiovascular and circulatory diseases — though isolating radiation's role from other lifestyle factors remains scientifically challenging.</p>
+        </div>
+        <div class="health-card">
+          <div class="health-icon">🧬</div>
+          <h4>Genetic Effects</h4>
+          <p>A landmark 2021 study found <strong>no evidence of additional DNA damage</strong> in children of Chernobyl survivors, suggesting that radiation-induced genetic mutations did not significantly pass to the next generation.</p>
+        </div>
+      </div>
+
+      <!-- Liquidator health timeline chart -->
+      <div class="chart-section">
+        <h3 class="chart-title">Liquidator Health Decline Over Time (Ukraine)</h3>
+        <p class="chart-desc">Official Ukrainian health registries document the dramatic deterioration in liquidator health status over the decades following the disaster.</p>
+        <div class="chart-wrap">
+          <canvas id="liquidatorChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ECOLOGY ===== -->
+  <section id="ecology" class="section section-green">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gallery V</span>
+        <h2 class="section-title">Nature's Resilience</h2>
+        <p class="section-desc">In the absence of humans, the Chernobyl Exclusion Zone has become one of Europe's most remarkable wildlife sanctuaries — a living laboratory for understanding radiation's effects on ecosystems.</p>
+      </div>
+
+      <div class="exhibit-card">
+        <div class="exhibit-img-wrap">
+          <img src="images/chernobyl_wildlife.png" alt="Wildlife in Chernobyl exclusion zone" loading="lazy" />
+          <div class="exhibit-img-caption">
+            <em>Wolves in the Chernobyl Exclusion Zone</em>. 2015. <em>Current Biology</em>, www.cell.com/current-biology/fulltext/S0960-9822(15)00988-4.
+          </div>
+        </div>
+        <div class="exhibit-text">
+          <h3>An Unexpected Sanctuary</h3>
+          <p>When 116,000 people were permanently evacuated from the 4,200 km² Chernobyl Exclusion Zone, they left behind something unexpected: space for nature. Within years, populations of wolves, bears, lynx, elk, wild boar, and dozens of other species began to flourish in the absence of human activity (Deryabina et al. 2015).</p>
+          <p>A landmark 2015 study published in <em>Current Biology</em> found that <strong>wolf populations in the CEZ were seven times higher</strong> than in comparable nature reserves in the region. Long-term census data showed abundant populations of elk, roe deer, wild boar, foxes, and beavers throughout the zone — regardless of radiation levels (Deryabina et al. 2015).</p>
+          <div class="fact-box fact-box-green">
+            <span class="fact-icon">🐺</span>
+            <p>The Exclusion Zone has become one of the <strong>largest de facto nature reserves in Europe</strong>, covering approximately 2,800 km² in Ukraine and Belarus combined.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wildlife chart -->
+      <div class="chart-section">
+        <h3 class="chart-title">Wildlife Population Comparison: CEZ vs. Comparable Reserves</h3>
+        <p class="chart-desc">Long-term census data (2008–2010) comparing large mammal populations in the Chernobyl Exclusion Zone versus nearby nature reserves of similar size and habitat type (Deryabina et al. 2015).</p>
+        <div class="chart-wrap">
+          <canvas id="wildlifeChart"></canvas>
+        </div>
+        <p class="chart-source">Source: Deryabina et al. (2015), Current Biology. Data represent relative abundance indices from aerial surveys and track counts.</p>
+      </div>
+
+      <div class="exhibit-card exhibit-card-reverse">
+        <div class="exhibit-img-wrap">
+          <img src="images/wildlife_refuge.jpg" alt="Wildlife refuge in Chernobyl" loading="lazy" />
+          <div class="exhibit-img-caption">
+            <em>Brown bears and wild boar captured by camera traps in the Red Forest area</em>. 2016. <em>UNEP</em>.
+          </div>
+        </div>
+        <div class="exhibit-text">
+          <h3>The Red Forest: From Death to Rebirth</h3>
+          <p>In the immediate aftermath of the explosion, 4 km² of pine forest directly downwind of the reactor turned reddish-brown and died from radiation exposure — earning the name the <strong>"Red Forest."</strong> It was one of the most visually striking signs of the disaster's ecological impact.</p>
+          <p>Yet within years, the forest began to regenerate. Today, the Red Forest area is dense with vegetation and teeming with wildlife. Camera trap surveys conducted in 2016–2017 documented <strong>14 species of mammals</strong> in the Red Forest alone, including wolves, wild boar, raccoon dogs, and roe deer.</p>
+          <p>Radiation-resistant fungi, including <em>Cladosporium sphaerospermum</em>, have colonized the walls of the destroyed reactor itself — using ionizing radiation as an energy source in a process called <strong>radiosynthesis</strong>.</p>
+          <div class="fact-box fact-box-green">
+            <span class="fact-icon">🌿</span>
+            <p>The Chernobyl Radiation and Ecological Biosphere Reserve was established in 2016, formally recognizing the zone's ecological value and providing legal protection for its wildlife.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Radiation decay chart -->
+      <div class="chart-section">
+        <h3 class="chart-title">Radioactive Decay of Key Isotopes Over Time</h3>
+        <p class="chart-desc">Different radioactive isotopes released by the disaster decay at vastly different rates. Understanding these half-lives is crucial to understanding both the immediate danger and the long-term contamination timeline.</p>
+        <div class="chart-wrap">
+          <canvas id="decayChart"></canvas>
+        </div>
+        <p class="chart-source">Note: Iodine-131 (half-life 8 days) was responsible for most thyroid cancer cases. Caesium-137 (half-life 30 years) remains the primary long-term contaminant. Strontium-90 (half-life 29 years) persists in bones and soil.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ARTIFACTS ===== -->
+  <section id="objects" class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gallery VI</span>
+        <h2 class="section-title">Objects from the Zone</h2>
+        <p class="section-desc">These artifacts — some physical, some conceptual — tell the story of the disaster, the human response, and the world left behind.</p>
+      </div>
+
+      <div class="artifacts-grid">
+        <div class="artifact-card" onclick="openArtifact('sarcophagus')">
+          <div class="artifact-img">
+            <img src="images/sarcophagus.jpg" alt="Chernobyl Sarcophagus" loading="lazy" />
+          </div>
+          <div class="artifact-info">
+            <span class="artifact-tag">Engineering</span>
+            <h4>The New Safe Confinement</h4>
+            <p>The €1.5 billion steel arch built to contain Reactor No. 4 for 100 years. Weighing 36,000 tonnes and spanning 257 metres, it is the largest movable structure ever built.</p>
+            <button class="artifact-btn">View Details →</button>
+          </div>
+        </div>
+
+        <div class="artifact-card" onclick="openArtifact('pripyat')">
+          <div class="artifact-img">
+            <img src="images/pripyat_abandoned.jpg" alt="Pripyat amusement park" loading="lazy" />
+          </div>
+          <div class="artifact-info">
+            <span class="artifact-tag">Ghost City</span>
+            <h4>Pripyat Amusement Park</h4>
+            <p>The famous yellow Ferris wheel of Pripyat — scheduled to open on May 1, 1986, five days after the disaster. It never carried a single passenger. Today it stands as one of the most iconic symbols of the disaster.</p>
+            <button class="artifact-btn">View Details →</button>
+          </div>
+        </div>
+
+        <div class="artifact-card" onclick="openArtifact('dosimeter')">
+          <div class="artifact-img">
+            <img src="images/dosimeter_dp5v.jpg" alt="Dosimeter DP-5V" loading="lazy" />
+          </div>
+          <div class="artifact-info">
+            <span class="artifact-tag">Instrument</span>
+            <h4>The Dosimeter That Lied</h4>
+            <p>Soviet dosimeters issued to first responders on the night of the disaster were only calibrated to read up to 3.6 roentgens per hour. The actual radiation levels were thousands of times higher.</p>
+            <button class="artifact-btn">View Details →</button>
+          </div>
+        </div>
+
+        <div class="artifact-card" onclick="openArtifact('elephantfoot')">
+          <div class="artifact-img">
+            <img src="images/elephant_foot.jpg" alt="The Elephant's Foot" loading="lazy" />
+          </div>
+          <div class="artifact-info">
+            <span class="artifact-tag">Corium</span>
+            <h4>The Elephant's Foot</h4>
+            <p>A mass of solidified lava-like nuclear fuel (corium) that formed in the basement of Reactor No. 4. Discovered in December 1986, it emitted 10,000 roentgens per hour — a lethal dose in under 2 minutes.</p>
+            <button class="artifact-btn">View Details →</button>
+          </div>
+        </div>
+
+        <div class="artifact-card" onclick="openArtifact('liquidator-medal')">
+          <div class="artifact-img">
+            <img src="images/liquidator_medal.jpg" alt="Liquidator Medal" loading="lazy" />
+          </div>
+          <div class="artifact-info">
+            <span class="artifact-tag">Commemoration</span>
+            <h4>The Liquidator's Medal</h4>
+            <p>A unique medal awarded to the hundreds of thousands of workers who risked — and often sacrificed — their health to contain the disaster.</p>
+            <button class="artifact-btn">View Details →</button>
+          </div>
+        </div>
+
+        <div class="artifact-card" onclick="openArtifact('pripyat-city')">
+          <div class="artifact-img">
+            <img src="images/pripyat_city.jpeg" alt="Pripyat city" loading="lazy" />
+          </div>
+          <div class="artifact-info">
+            <span class="artifact-tag">Abandoned City</span>
+            <h4>Pripyat: A City Frozen in Time</h4>
+            <p>Built in 1970 to house workers of the Chernobyl plant, Pripyat had a population of 49,360 at the time of the disaster. Today it remains abandoned, slowly being reclaimed by nature.</p>
+            <button class="artifact-btn">View Details →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEGACY ===== -->
+  <section id="legacy" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gallery VII</span>
+        <h2 class="section-title">Legacy &amp; Lessons</h2>
+        <p class="section-desc">Chernobyl reshaped nuclear policy, accelerated the fall of the Soviet Union, and continues to inform our understanding of radiation, ecology, and human resilience.</p>
+      </div>
+
+      <!-- Economic cost chart -->
+      <div class="chart-section">
+        <h3 class="chart-title">The Economic Cost of Chernobyl</h3>
+        <p class="chart-desc">The financial burden of the disaster has been staggering and continues to this day. These figures represent estimated costs across different phases of the response and recovery.</p>
+        <div class="chart-wrap">
+          <canvas id="costChart"></canvas>
+        </div>
+      </div>
+
+      <div class="legacy-grid">
+        <div class="legacy-card">
+          <div class="legacy-icon">🏛️</div>
+          <h4>Political Transformation</h4>
+          <p>Mikhail Gorbachev later wrote that Chernobyl was "perhaps the real cause of the collapse of the Soviet Union." The disaster forced glasnost (openness) from a slogan into practice, as the government could no longer hide the scale of the catastrophe from its own people.</p>
+        </div>
+        <div class="legacy-card">
+          <div class="legacy-icon">⚛️</div>
+          <h4>Nuclear Safety Revolution</h4>
+          <p>Chernobyl triggered a global overhaul of nuclear safety standards. The RBMK reactor design flaw was corrected worldwide. New international conventions on nuclear accident notification and assistance were created. Safety culture became a central pillar of nuclear regulation.</p>
+        </div>
+        <div class="legacy-card">
+          <div class="legacy-icon">🌱</div>
+          <h4>Ecological Laboratory</h4>
+          <p>The Exclusion Zone has become one of the world's most important ecological research sites. Studies on radiation's effects on wildlife, plants, and microorganisms continue to yield insights relevant to cancer research, space exploration, and environmental science.</p>
+        </div>
+        <div class="legacy-card">
+          <div class="legacy-icon">🎭</div>
+          <h4>Cultural Memory</h4>
+          <p>Chernobyl has inspired a vast body of art, literature, and film — from Svetlana Alexievich's Nobel Prize-winning "Voices from Chernobyl" to the 2019 HBO miniseries. These works ensure the human stories of the disaster are not forgotten.</p>
+        </div>
+        <div class="legacy-card">
+          <div class="legacy-icon">⚔️</div>
+          <h4>Ongoing Threats</h4>
+          <p>In February 2025, a Russian drone struck the New Safe Confinement, damaging its protective covering. By December 2025, the IAEA confirmed the structure could no longer perform its primary safety functions. The disaster's legacy remains a living, unresolved challenge.</p>
+        </div>
+        <div class="legacy-card">
+          <div class="legacy-icon">🔬</div>
+          <h4>Medical Advances</h4>
+          <p>The treatment of ARS patients at Chernobyl advanced bone marrow transplant techniques and radiation medicine. Long-term studies of survivors have provided invaluable data on radiation's health effects, informing cancer treatment protocols worldwide.</p>
+        </div>
+      </div>
+
+      <!-- Final quote -->
+      <div class="closing-quote">
+        <blockquote>
+          "We are the last generation to have lived in the world before Chernobyl. And the first to live in the world after it."
+          <cite>— Svetlana Alexievich, <em>Voices from Chernobyl</em> (1997)</cite>
+        </blockquote>
+      </div>
+
+      <!-- Timeline to present -->
+      <div class="chart-section">
+        <h3 class="chart-title">Radiation Levels at the Exclusion Zone: Then and Now</h3>
+        <p class="chart-desc">Background radiation levels in the Chernobyl Exclusion Zone have declined dramatically since 1986, though they remain elevated above natural background in many areas. This chart shows the relative decline in external gamma dose rate over time.</p>
+        <div class="chart-wrap">
+          <canvas id="radiationTimeChart"></canvas>
+        </div>
+        <p class="chart-source">Note: Values are illustrative of the general trend based on published data. Actual levels vary significantly by location within the zone. Some "hot spots" retain very high contamination. Natural background is approximately 0.1–0.3 µSv/hr.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORKS CITED ===== -->
+  <section id="works-cited" class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Works Cited</h2>
+        <p class="section-desc">Complete list of primary and secondary academic sources, visual media, and supplemental references used in this exhibit.</p>
+      </div>
+      <div class="works-cited-content">
+        <h3 class="works-cited-subheading">Primary &amp; Secondary Academic Sources</h3>
+        <ul class="mla-list">
+          <li>Alexievich, Svetlana. <em>Voices from Chernobyl: The Oral History of a Nuclear Disaster</em>. Translated by Keith Gessen, Dalkey Archive Press, 2005.</li>
+          <li>Deryabina, T. G., et al. "Long-term census data reveal abundant wildlife populations at Chernobyl." <em>Current Biology</em>, vol. 25, no. 19, 2015, pp. R824-R826.</li>
+          <li>Mousseau, Timothy A., and Anders P. Møller. "Genetic and Ecological Studies of Animals in Chernobyl and Fukushima." <em>Journal of Heredity</em>, vol. 105, no. 5, 2014, pp. 704-709.</li>
+          <li>United Nations Scientific Committee on the Effects of Atomic Radiation. "Sources and Effects of Ionizing Radiation, Annex D: Health effects due to radiation from the Chernobyl accident." <em>UNSCEAR 2008 Report</em>, United Nations, 2011.</li>
+          <li>World Health Organization. <em>Health Effects of the Chernobyl Accident and Special Health Care Programmes</em>. WHO Press, 2006.</li>
+        </ul>
+
+        <h3 class="works-cited-subheading">Visual Media &amp; Artifact References</h3>
+        <ul class="mla-list">
+          <li><em>Aerial View of the Destroyed Reactor No. 4</em>. 1986. <em>The Atlantic</em>, www.theatlantic.com/photo/2011/03/the-chernobyl-disaster-25-years-later/100033/.</li>
+          <li><em>Brown bears and wild boar captured by camera traps in the Red Forest area</em>. 2016. <em>UNEP</em>.</li>
+          <li><em>Caesium-137 Contamination across Europe</em>. 1996. <em>IAEA</em>, www.iaea.org/resources/brochure/chernobyl-looking-back-to-go-forward.</li>
+          <li><em>Chernobyl Liquidator's Medal</em>. 1986. <em>I Like to Hear Myself Talk</em>, iliketohearmyselfalk.com.</li>
+          <li><em>Liquidators Clearing Radioactive Debris from the Reactor Roof</em>. 1986. <em>The Atlantic</em>, www.theatlantic.com/photo/2011/03/the-chernobyl-disaster-25-years-later/100033/.</li>
+          <li><em>Russian Military DP-5V Geiger Counter</em>. 1986. <em>Reddit</em>, r/Radiation.</li>
+          <li><em>The Elephant's Foot Corium Mass</em>. 1986. <em>Nautilus</em>, nautil.us/the-famous-photo-of-chernobyls-most-dangerous-radioactive-lava-237346/.</li>
+          <li><em>Wolves in the Chernobyl Exclusion Zone</em>. 2015. <em>Current Biology</em>, www.cell.com/current-biology/fulltext/S0960-9822(15)00988-4.</li>
+        </ul>
+
+        <h3 class="works-cited-subheading">Web &amp; Supplemental Data</h3>
+        <ul class="mla-list">
+          <li>"Chernobyl Disaster." <em>Wikipedia: The Free Encyclopedia</em>, Wikimedia Foundation, 2 Mar. 2026, en.wikipedia.org/wiki/Chernobyl_disaster.</li>
+          <li>"How Chernobyl has become an unexpected haven for wildlife." <em>UNEP News and Stories</em>, United Nations Environment Programme, 16 Sept. 2020, www.unep.org/news-and-stories/story/how-chernobyl-has-become-unexpected-haven-wildlife.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>☢ Chernobyl Exhibit</h4>
+          <p>An interactive museum exhibit exploring the short and long-term survival of the 1986 Chernobyl nuclear disaster. Built with research from WHO, IAEA, UNSCEAR, and peer-reviewed scientific literature.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Key Sources</h4>
+          <ul>
+            <li>WHO Chernobyl Forum Report (2005)</li>
+            <li>IAEA Chernobyl Legacy Report</li>
+            <li>UNSCEAR 2008 Report</li>
+            <li>Deryabina et al., Current Biology (2015)</li>
+            <li>CNSC Health Effects of Chornobyl (2025)</li>
+            <li>Wikipedia — Chernobyl Disaster</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Exhibit Sections</h4>
+          <ul>
+            <li><a href="#timeline">The Night of April 26</a></li>
+            <li><a href="#short-term">Short-Term Survival</a></li>
+            <li><a href="#survivors">Voices of Survival</a></li>
+            <li><a href="#long-term">Long-Term Health Effects</a></li>
+            <li><a href="#ecology">Nature's Resilience</a></li>
+            <li><a href="#objects">Objects from the Zone</a></li>
+            <li><a href="#legacy">Legacy &amp; Lessons</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>This exhibit is created for educational purposes. All statistics are sourced from peer-reviewed research and official international organizations.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== ARTIFACT MODAL ===== -->
+  <div id="artifactModal" class="modal" role="dialog" aria-modal="true">
+    <div class="modal-overlay" onclick="closeArtifact()"></div>
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeArtifact()" aria-label="Close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
