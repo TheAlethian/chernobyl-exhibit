@@ -789,52 +789,6 @@ ul { list-style: none; }
 /* ============================================================
    FOOTER
    ============================================================ */
-#footer {
-  background: #080809;
-  border-top: 1px solid rgba(255,255,255,0.06);
-  padding: 4rem 0 2rem;
-  color: #aaa;
-}
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
-  gap: 3rem;
-  margin-bottom: 3rem;
-}
-
-.footer-col h4 {
-  font-family: var(--font-serif);
-  font-size: 1.1rem;
-  color: var(--clr-accent);
-  margin-bottom: 1rem;
-}
-
-.footer-col p {
-  font-size: 0.85rem;
-  line-height: 1.7;
-}
-
-.footer-col ul li {
-  font-size: 0.85rem;
-  margin-bottom: 0.4rem;
-}
-
-.footer-col ul li a {
-  color: #aaa;
-}
-
-.footer-col ul li a:hover {
-  color: var(--clr-accent);
-}
-
-.footer-bottom {
-  border-top: 1px solid rgba(255,255,255,0.06);
-  padding-top: 1.5rem;
-  font-size: 0.78rem;
-  color: #555;
-  text-align: center;
-}
 
 /* ============================================================
    MODAL
@@ -1086,11 +1040,6 @@ ul { list-style: none; }
   .exhibit-card-reverse {
     grid-template-columns: 1fr;
     direction: ltr;
-  }
-
-  .footer-grid {
-    grid-template-columns: 1fr;
-    gap: 2rem;
   }
 
   .hero-stats { gap: 1rem; }
